@@ -571,6 +571,29 @@
     }
   },
   {
+    "name": "sql-safety-and-tuning",
+    "description": "SQL safety and tuning skill for Oracle and PostgreSQL: stops dangerous writes without a clear scope, finds missing or bad indexes, and checks that tuned queries return the same results. Index changes are only recommended, never applied without the user's OK.",
+    "author": {
+      "name": "Gustavo Lima",
+      "url": "https://github.com/gustavolima007"
+    },
+    "repository": "https://github.com/gustavolima007/sql-safety-and-tuning",
+    "homepage": "https://github.com/gustavolima007/sql-safety-and-tuning",
+    "license": "MIT",
+    "keywords": [
+      "sql",
+      "database",
+      "oracle",
+      "postgresql",
+      "tuning",
+      "dba"
+    ],
+    "source": {
+      "source": "github",
+      "repo": "gustavolima007/sql-safety-and-tuning"
+    }
+  },
+  {
     "name": "ui5",
     "description": "SAPUI5 / OpenUI5 plugin for GitHub CoPilot. Create and validate UI5 projects, access API documentation, run UI5 linter, get development guidelines and best practices for UI5 development.",
     "version": "0.1.4",
