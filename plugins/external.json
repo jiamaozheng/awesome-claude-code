@@ -289,6 +289,28 @@
     }
   },
   {
+    "name": "enterprise-agent-skills",
+    "description": "A pack of agent skills that work as one pipeline in a single install: requirements grilling first, then design if there is a screen, database safety if data changes, code review, and a human merge at the end. Only the database skill is mine; the other bundled skills are third-party MIT skills credited to their authors in the repo.",
+    "author": {
+      "name": "Gustavo Lima",
+      "url": "https://github.com/gustavolima007"
+    },
+    "repository": "https://github.com/gustavolima007/enterprise-agent-skills",
+    "homepage": "https://github.com/gustavolima007/enterprise-agent-skills",
+    "license": "MIT",
+    "keywords": [
+      "enterprise",
+      "agent-skills",
+      "pipeline",
+      "requirements",
+      "code-review"
+    ],
+    "source": {
+      "source": "github",
+      "repo": "gustavolima007/enterprise-agent-skills"
+    }
+  },
+  {
     "name": "figma",
     "description": "Plugin that includes the Figma MCP server and Skills for common workflows.",
     "version": "1.0.0",
